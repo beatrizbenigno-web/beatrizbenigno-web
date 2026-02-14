@@ -1,16 +1,22 @@
-## Hi there 👋
+## Olá, me chamo Beatriz Benigno!
 
-<!--
-**beatrizbenigno-web/beatrizbenigno-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-  Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade Federal Do Cariri (UFCA).
+-  Atualmente focada em **Python** e **Banco de Dados (SQL)**
 
-Here are some ideas to get you started:
+### Backend & Database
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="40" alt="python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" width="40" alt="postgresql" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" width="40" alt="vscode" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" width="40" alt="git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" width="40" alt="github" />
+</div>
+
+### Contact
+<a href="https://www.linkedin.com/in/beatriz-benigno-21b690371/" target="_blank">
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
